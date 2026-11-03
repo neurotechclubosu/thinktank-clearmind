@@ -1,0 +1,17 @@
+condition,oef,pco2_arterial_torr,ph_arterial,pco2_venous_measured_torr,ph_venous_measured,pco2_venous_model_torr,ph_venous_model
+normocarbia,0.36,43,7.38,54,7.33,52.8,7.32
+normocarbia,0.37,42,7.40,51,7.35,51.5,7.34
+hyperoxia,0.37,40,7.41,50,7.35,49.5,7.35
+hypercarbia,0.23,53,7.33,58,7.30,59.4,7.29
+hypoxia,0.32,36,7.46,41,7.41,40.6,7.42
+normocarbia,0.35,38.4,7.44,45,7.41,46.4,7.38
+normocarbia,0.35,39.4,7.44,48.8,7.35,48.3,7.34
+hypercarbia,0.36,42.5,7.39,50.7,7.36,51.8,7.36
+hypercarbia,0.32,44.7,7.35,53.8,7.32,52.7,7.30
+normocarbia,0.36,38.5,7.40,48.9,7.35,47.5,7.34
+hypocarbia,0.45,32.2,7.46,42,7.41,42.9,7.38
+hypoxia,0.31,39.12,7.44,45.96,7.40,44,7.40
+normocarbia,0.35,40.81,7.42,49.77,7.37,49.7,7.36
+normocarbia,0.39,43,7.40,50.17,7.36,53,7.34
+normocarbia,0.37,36.4,7.44,53.7,7.38,45.3,7.37
+normocarbia,0.35,41.3,7.41,49.7,7.37,50.1,7.35
